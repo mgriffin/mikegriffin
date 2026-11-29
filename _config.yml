@@ -11,11 +11,11 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - script
-  - test
   - vendor
 
 plugins:
   - jekyll-sitemap
+  - jekyll-redirect-from
 
 defaults:
   -

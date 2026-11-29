@@ -3,6 +3,7 @@ layout: post
 title: "Cropped png and jpg graphs when using scruffy"
 date: 2011-01-14 12:28
 tags: 
+redirect_from: /blog/20110128-cropped-png-and-jpg-graphs-when-using-scruffy
 ---
 
 I've been messing with the ruby graph library,
